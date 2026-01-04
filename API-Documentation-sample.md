@@ -70,9 +70,11 @@ Thist is just a sample of how an API Documentation could be written - a sort of 
 
 Response code `200: OK` 
 
+Response code `400: Bad request` (look for url to error codes - check out the messages)
 
+### Parameters
 
-
+- `<parameter1> `  Key/Value - This should be used; the type; optional/Mandatory; Any prefixed values; enter an example;
 
 
 
