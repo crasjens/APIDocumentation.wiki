@@ -6,7 +6,7 @@ Thist is just a sample of how an API Documentation could be written - a sort of 
 - What is Stripe, what is this API, Is at REST API, what is it intended for and for whom. Use Cases i.e. finacial services of online stores aso.
 
 ## How to connect
-- To connect to Stripe API, you need to use the base url, register for an account on stripe.com, to be able to get full acces to the api.
+- To connect to Stripe API, you need to use the `https://api.stripe.com` base URL, register for an account on stripe.com, to be able to get full acces to the api.
 
 ## Authenticate
 - Get the API key, go there ... do that ..
