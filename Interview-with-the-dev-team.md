@@ -91,18 +91,3 @@ curl -X GET "[https://api.domæne.dk/v1/resource](https://api.domæne.dk/v1/reso
   -H "Authorization: Bearer DIN_TOKEN" \
   -H "Content-Type: application/json"
 ```
-
-### Sidebar skabelon (_Sidebar.md)
----
-
-### 📘 Generel Info
-* [[Introduktion|Home]]
-* [[Autentificering|Auth]]
-* [[Fejlkoder|Errors]]
-
-### 🚀 API Endpoints
-* **Brugere**
-  * [[Hent alle brugere|GET-Users]]
-  * [[Opret ny bruger|POST-User]]
-* **Ordrer**
-  * [[Hent ordrer|GET-Orders]]
