@@ -31,14 +31,14 @@
 - [ ] **13. Fejlkoder:** Hvilke specifikke fejlkoder returneres, og hvad betyder de?
 - [ ] **14. Rate Limiting:** Hvor mange kald må man lave pr. tidsenhed?
 
-
-15. Hvordan håndteres versionering (f.eks. /v1/ i URL eller via Headers)?
-
-
-### Endpoint dokumentation
+---
+- [ ] **15. Versionering:** Hvordan håndteres versionering (f.eks. /v1/ i URL eller via Headers)?
 ---
 
-# [METODE] /sti/til/endpoint
+### Endpoint dokumentation
+
+#### [METODE] /sti/til/endpoint
+---
 
 > Kort beskrivelse af hvad endpointet gør.
 
