@@ -1,6 +1,6 @@
-### ======================================================
+
 ### DEL 1: 15 UNIVERSELLE SPØRGSMÅL TIL UDVIKLEREN
-### ======================================================
+---
 
 1. Hvilket konkret forretningsproblem løser dette API?
 2. Hvem er målgruppen (interne vs. eksterne udviklere)?
@@ -18,9 +18,9 @@
 14. Hvad er Rate Limiting (hvor mange kald må man lave pr. tidsenhed)?
 15. Hvordan håndteres versionering (f.eks. /v1/ i URL eller via Headers)?
 
-### ======================================================
+
 ### DEL 2: ENDPOINT DOKUMENTATIONSSKABELON
-### ======================================================
+---
 
 # [METODE] /sti/til/endpoint
 
@@ -76,9 +76,8 @@ curl -X GET "[https://api.domæne.dk/v1/resource](https://api.domæne.dk/v1/reso
   -H "Content-Type: application/json"
 ```
 
-### ======================================================
 ### DEL 3: SIDEBAR MENU SKABELON (_Sidebar.md)
-### ======================================================
+---
 
 ### 📘 Generel Info
 * [[Introduktion|Home]]
