@@ -1,21 +1,37 @@
 
 ### DEL 1: 15 UNIVERSELLE SPØRGSMÅL TIL UDVIKLEREN
 ---
+### API-gennemgang
 
-1. Hvilket konkret forretningsproblem løser dette API?
-2. Hvem er målgruppen (interne vs. eksterne udviklere)?
-3. Hvad er Base URL til hhv. Production og Sandbox/Staging?
-4. Hvilken autentificeringstype benyttes (API Key, OAuth2, JWT)?
-5. Præcis hvor i Headeren skal credentials placeres (f.eks. Authorization: Bearer)?
-6. Hvilke "scopes" eller rettigheder kræver de forskellige kald?
-7. Hvilke parametre er obligatoriske (Required) for dette endpoint?
-8. Hvilke datatyper forventes (string, integer, boolean, ISO-dato)?
-9. Findes der begrænsninger på input (maks karakterer, intervaller)?
-10. Er der afhængigheder (skal man kalde endpoint A før man kan bruge B)?
-11. Hvordan ser en komplet succesfuld JSON-respons (200 OK) ud?
-12. Understøtter API'et filtrering, sortering eller paginering af data?
-13. Hvilke specifikke fejlkoder returneres, og hvad betyder de i denne kontekst?
-14. Hvad er Rate Limiting (hvor mange kald må man lave pr. tidsenhed)?
+### Fase 1: Formål og Strategi
+- [ ] **1. Forretningsværdi:** Hvilket konkret forretningsproblem løser dette API?
+- [ ] **2. Målgruppe:** Hvem er den primære målgruppe (interne vs. eksterne udviklere)?
+
+---
+
+### Fase 2: Adgang og Sikkerhed
+- [ ] **3. Miljøer:** Hvad er Base URL til hhv. Production og Sandbox/Staging?
+- [ ] **4. Autentificering:** Hvilken autentificeringstype benyttes (API Key, OAuth2, JWT)?
+- [ ] **5. Header:** Præcis hvor i Headeren skal credentials placeres (f.eks. `Authorization: Bearer`)?
+- [ ] **6. Scopes:** Hvilke "scopes" eller rettigheder kræver de forskellige kald?
+
+---
+
+### Fase 3: Endpoint Arkitektur og Logik
+- [ ] **7. Parametre:** Hvilke parametre er obligatoriske (Required) for dette endpoint?
+- [ ] **8. Datatyper:** Hvilke datatyper forventes (string, integer, boolean, ISO-dato)?
+- [ ] **9. Begrænsninger:** Findes der begrænsninger på input (maks karakterer, intervaller)?
+- [ ] **10. Afhængigheder:** Skal man kalde endpoint A før man kan bruge B?
+
+---
+
+### Fase 4: Respons og Performance
+- [ ] **11. Respons eksempel:** Hvordan ser en komplet succesfuld JSON-respons (200 OK) ud?
+- [ ] **12. Data-styring:** Understøtter API'et filtrering, sortering eller paginering?
+- [ ] **13. Fejlkoder:** Hvilke specifikke fejlkoder returneres, og hvad betyder de?
+- [ ] **14. Rate Limiting:** Hvor mange kald må man lave pr. tidsenhed?
+
+
 15. Hvordan håndteres versionering (f.eks. /v1/ i URL eller via Headers)?
 
 
