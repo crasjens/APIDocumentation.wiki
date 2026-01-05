@@ -1,5 +1,5 @@
 
-### DEL 1: 15 UNIVERSELLE SPØRGSMÅL TIL UDVIKLEREN
+### Spørgsmål til dev-team
 ---
 ### API-gennemgang
 
@@ -35,7 +35,7 @@
 15. Hvordan håndteres versionering (f.eks. /v1/ i URL eller via Headers)?
 
 
-### DEL 2: ENDPOINT DOKUMENTATIONSSKABELON
+### Endpoint dokumentation
 ---
 
 # [METODE] /sti/til/endpoint
@@ -92,7 +92,7 @@ curl -X GET "[https://api.domæne.dk/v1/resource](https://api.domæne.dk/v1/reso
   -H "Content-Type: application/json"
 ```
 
-### DEL 3: SIDEBAR MENU SKABELON (_Sidebar.md)
+### Sidebar skabelon (_Sidebar.md)
 ---
 
 ### 📘 Generel Info
