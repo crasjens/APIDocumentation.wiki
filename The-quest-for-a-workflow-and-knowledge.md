@@ -1,0 +1,10 @@
+- åbning og import af Petstore api i swaggerhub
+- authorization
+- Test af Endpoint (GET/POST)
+- Test af GET /pet/findByStatus
+- Test af POST /pet (første forsøg)
+- Test af POST /pet (andet forsøg med eget ID)
+- oprettelse af ny path
+- oprettelse af tags
+- oprettelse af description
+- beskrivelse af et endpoint og dets funktion
