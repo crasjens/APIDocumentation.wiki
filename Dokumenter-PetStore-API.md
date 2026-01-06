@@ -1,6 +1,6 @@
 # 🧭 **Resume af arbejdet i SwaggerHub
 
-## **1) Åbning af Petstore‑API’et i SwaggerHub**
+## **1. Åbning af Petstore‑API’et i SwaggerHub**
 
 Log ind op SwaggerHub. Importer Petstore-API'et fra følgende adresse: 
 
@@ -15,7 +15,7 @@ Log ind op SwaggerHub. Importer Petstore-API'et fra følgende adresse:
 
 ---
 
-## **2) Autorisation med API‑nøgle**
+## **2. Autorisation med API‑nøgle**
 
 - Alle endpoints kan testes med `specail-key` som demo API-key.
 
