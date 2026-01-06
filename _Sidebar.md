@@ -1,11 +1,13 @@
 ### 📘 Generel Info
 * [[Introduktion|Home]]
-* [[Autentificering|Auth]]
-* [[Fejlkoder|Errors]]
+* [[Åbning af Petstore‑API’et i SwaggerHub]]
+* [[Autorisation med API‑key]]
 
-### 🚀 API Endpoints
-* **Brugere**
-  * [[Hent alle brugere|GET-Users]]
-  * [[Opret ny bruger|POST-User]]
+### 🚀 API Endpoints til test
+* **Metoder og endpoints**
+* Pet
+  * [[Test af GET /pet/findByStatus |GET-Pet]]
+  * [[4) Test af POST /pet (første forsøg)]]
+  * [[Tilføj dyr|POST-User]]
 * **Ordrer**
   * [[Hent ordrer|GET-Orders]]
