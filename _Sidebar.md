@@ -1,8 +1,8 @@
 ### 📘 Generel Info
 * [[Introduktion|Home]]
-* [[Arbejdsgang - tilegnelse af viden]]
-* [[Åbning af Petstore‑API’et i SwaggerHub]]
-* [[Autorisation med API‑key]]
+* [[The quest for a workflow and knowledge]]
+  * [[Åbning af Petstore‑API’et i SwaggerHub]]
+  * [[Autorisation med API‑key]]
 
 ### 🚀 API Endpoints til test
 * **Metoder og endpoints**
