@@ -24,3 +24,5 @@ This is a demonstration API named Petstore, used to showcase how this platform a
 All endpoints are open for testing, and you can use the API-key `special-key`. Just click the "Authorize" button below to see the security schemes used by the API. The format is **api_key** (type: `apiKey`, in: `header`, name: `api_key`), and you simply enter `special-key` as the value.  
     
 This page is just a fraction of what SwaggerHub is capable of. Learn more about [Swagger](https://swagger.io).
+
+And already at this early stage it has become clear that this is not how et should be written in here - but i will leave it for now.
