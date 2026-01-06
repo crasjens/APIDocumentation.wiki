@@ -1,5 +1,6 @@
 ### 📘 Generel Info
 * [[Introduktion|Home]]
+* [[Arbejdsgang - tilegnelse af viden]]
 * [[Åbning af Petstore‑API’et i SwaggerHub]]
 * [[Autorisation med API‑key]]
 
