@@ -18,7 +18,7 @@ Jeg har tænkt at bruge sidebar i github wikke som disposition, og jeg vil dels 
 
 her er min intro:
 
-## Presentation of the API I made on swagger
+## Presentation of the API - copy from swagger
 
 This is a demonstration API named Petstore, used to showcase how this platform and OpenAPI work and supplement each other.
 
