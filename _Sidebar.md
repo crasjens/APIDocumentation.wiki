@@ -13,4 +13,4 @@
   - [[Testing POST /pet]]
   - [[Add animal POST-User]]
 - **Orders**
-  - [[Hent ordrer|GET-Orders]]
+  - [[Place order|GET-Orders]]
