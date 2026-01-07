@@ -12,5 +12,5 @@
   - [[Testing GET /pet/findByStatus]]
   - [[Testing POST /pet]]
   - [[Add animal POST-User]]
-- **Ordrer**
+- **Orders**
   - [[Hent ordrer|GET-Orders]]
