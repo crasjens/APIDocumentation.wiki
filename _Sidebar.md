@@ -11,7 +11,6 @@
 - **Methods and endpoints**
 - Pet
   - [[GET /pet/findByStatus|Find pets by status]]
- 
     <small>Finder alle pets baseret på status (fx available, pending, sold)</small>
   - [[POST /pet]]  
     <small>Opretter et nyt pet‑objekt ud fra JSON‑payloaden</small>
