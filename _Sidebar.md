@@ -1,5 +1,5 @@
 ### 📘 In general
-- [[The quest for a workflow and knowledge]]
+- [[The quest for a workflow]]
   - [[Import Petstore‑API’et to SwaggerHub]]
   - [[How to Authorize with demo API‑key]]
   - [[Functionality - overview]]
