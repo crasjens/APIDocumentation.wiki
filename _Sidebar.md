@@ -2,8 +2,10 @@
 
 - [[Introduktion|Home]]
 - [[The quest for a workflow and knowledge]]
-  - [[Åbning af Petstore‑API’et i SwaggerHub]]
-  - [[Autorisation med API‑key]]
+  - [[Import Petstore‑API’et to SwaggerHub]]
+  - [[How to Authorize with demo API‑key]]
+  - [[Functionality - overview]
+
 
 ### 🚀 API Endpoints for testing
 
