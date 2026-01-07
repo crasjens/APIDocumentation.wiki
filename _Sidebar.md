@@ -14,7 +14,7 @@
   - [[POST /pet]]  
     <small>Opretter et nyt pet‑objekt ud fra JSON‑payloaden</small>
 - **Store**
-  - [[POST /store/order|Place an order]]    
+  - [[POST /store/order|Place an order to ne]]    
     <small>Opretter ordre ud fra JSON‑payload (fx id og quantity</small>
 - **User**
 - **Models**
