@@ -4,6 +4,7 @@
   - [[Import Petstore‑API’et to SwaggerHub]]
   - [[How to Authorize with demo API‑key]]
   - [[Functionality - overview]]
+  - [[Jump straight to swaggerhub]]
 
 
 ### 🚀 API Endpoints for testing
