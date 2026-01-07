@@ -1,9 +1,11 @@
-### 📘 Test the Sidebar as starting config point
+### 📘 API Resources
 
 **pet**
 
 **store**
 
 **user**
+
+### 📘 API Resource groups
 
 **Models**
