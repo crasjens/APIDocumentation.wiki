@@ -10,8 +10,8 @@
 - **Methods and endpoints**
 - Pet
   - [[GET /pet/findByStatus]]  
-    Finder alle pets baseret på status (fx available, pending, sold)
+    <small>Finder alle pets baseret på status (fx available, pending, sold)</small>
   - [[POST /pet]]  
-    Opretter et nyt pet‑objekt ud fra JSON‑payloaden
+    <small>Opretter et nyt pet‑objekt ud fra JSON‑payloaden</small>
 - **Orders**
   - [[Place order POST /store/order]]
