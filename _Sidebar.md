@@ -9,8 +9,9 @@
 
 - **Methods and endpoints**
 - Pet
-  - [[Testing GET /pet/findByStatus]]
-  - [[Testing POST /pet]]
-  - [[Add animal POST-User]]
+  - [[GET /pet/findByStatus]]  
+    Finder alle pets baseret på status (fx available, pending, sold)
+  - [[POST /pet]]  
+    Opretter et nyt pet‑objekt ud fra JSON‑payloaden
 - **Orders**
-  - [[Place order|GET-Orders]]
+  - [[Place order POST /store/order]]
