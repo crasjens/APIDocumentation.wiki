@@ -9,7 +9,6 @@
 ### 🚀 API Endpoints for testing
 
 - **Pet**
-- Pet
   - [[GET /pet/findByStatus|Find pets by status]]  
     <small>Finder alle pets baseret på status (fx available, pending, sold)</small>
   - [[POST /pet]]  
