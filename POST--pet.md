@@ -1,4 +1,4 @@
-## POST /pet
+Sender følgende payload og opretter en objekt med dyr
 
 ```json
 {
