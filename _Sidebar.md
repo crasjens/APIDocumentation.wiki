@@ -1,6 +1,6 @@
 ### Introduction
 
-[[Welcome to the wiki page|Home]]
+[[Welcome to the wiki page aka Home|Home]]
 
 ### 📘 API Resources
 
