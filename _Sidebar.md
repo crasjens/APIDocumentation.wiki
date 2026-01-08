@@ -1,8 +1,8 @@
 ### Introduction
 
-[[Welcome to the wiki page aka Home|Home]]
+[[Welcome to the wiki Homepage|Home]]
 
-[[Welcome to the test page aka Test|Test]]
+[[Welcome to the test page|Test]]
 
 ### 📘 API Resources
 
